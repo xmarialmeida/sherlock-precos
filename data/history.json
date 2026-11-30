@@ -2549,6 +2549,15 @@
    "total_parcelado": 4299.0,
    "preco_original": 4789.0,
    "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:07-03:00",
+   "preco_atual": 4299.0,
+   "parcelas_sem_juros": 12,
+   "valor_parcela": 358.25,
+   "total_parcelado": 4299.0,
+   "preco_original": 4789.0,
+   "via_servico": false
   }
  ],
  "fogao-brastemp-byo4ebr@brastemp": [
@@ -5372,6 +5381,15 @@
    "total_parcelado": 2142.96,
    "preco_original": 2971.0,
    "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:07-03:00",
+   "preco_atual": 2122.0,
+   "parcelas_sem_juros": 8,
+   "valor_parcela": 265.25,
+   "total_parcelado": 2122.0,
+   "preco_original": 2971.0,
+   "via_servico": false
   }
  ],
  "micro-ondas-brastemp-23l-inox-com-multi-preparos-bms23ar@brastemp": [
@@ -6993,6 +7011,11 @@
   },
   {
    "data": "2026-11-30T16:07-03:00",
+   "preco_atual": 4299.0,
+   "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:07-03:00",
    "preco_atual": 4299.0,
    "via_servico": false
   }
@@ -8843,6 +8866,11 @@
   },
   {
    "data": "2026-11-30T16:08-03:00",
+   "preco_atual": 3960.87,
+   "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:07-03:00",
    "preco_atual": 3960.87,
    "via_servico": false
   }
@@ -19786,6 +19814,47 @@
    ],
    "parcelado_com_juros": "10x de R$ 173,60 (total R$ 1.736,00)",
    "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:07-03:00",
+   "preco_atual": 1614.48,
+   "loja_destaque": "Magazine Luiza",
+   "comparador": [
+    {
+     "loja": "Magazine Luiza",
+     "preco": 1614.48,
+     "parcelas": 10,
+     "valor_parcela": 173.6,
+     "total_parcelado": 1736.0,
+     "com_juros": true
+    },
+    {
+     "loja": "Webcontinental",
+     "preco": 1629.18,
+     "parcelas": 8,
+     "valor_parcela": 210.43,
+     "total_parcelado": 1683.44,
+     "com_juros": true
+    },
+    {
+     "loja": "Amazon",
+     "preco": 1759.0
+    },
+    {
+     "loja": "Americanas",
+     "preco": 1779.93,
+     "parcelas": 8,
+     "valor_parcela": 229.37,
+     "total_parcelado": 1834.96,
+     "com_juros": true
+    },
+    {
+     "loja": "Fast Shop",
+     "preco": 1799.0
+    }
+   ],
+   "parcelado_com_juros": "10x de R$ 173,60 (total R$ 1.736,00)",
+   "via_servico": false
   }
  ],
  "lava-e-seca-lg-14kg-vc4-cv5014pc4-cor-inox@buscape": [
@@ -26246,6 +26315,11 @@
    "data": "2026-11-30T16:08-03:00",
    "preco_atual": 530.85,
    "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:07-03:00",
+   "preco_atual": 530.85,
+   "via_servico": false
   }
  ],
  "lava-e-seca-smart-com-inteligencia-artificial-aidd-12kg-lg-v@amazon": [
@@ -26838,6 +26912,15 @@
   {
    "data": "2026-11-30T16:08-03:00",
    "erro": "a página veio sem preço (serviço de leitura em pausa para economizar)"
+  },
+  {
+   "data": "2026-11-30T17:07-03:00",
+   "preco_atual": 3299.0,
+   "preco_original": 4797.9,
+   "parcelas_sem_juros": 12,
+   "valor_parcela": 274.99,
+   "total_parcelado": 3299.88,
+   "via_servico": false
   }
  ],
  "lava-loucas-electrolux-10-servicos-inox-com-funcao-higieniza@buscape": [
@@ -32316,6 +32399,46 @@
   },
   {
    "data": "2026-11-30T16:08-03:00",
+   "preco_atual": 3298.9999999999995,
+   "loja_destaque": "Amazon",
+   "comparador": [
+    {
+     "loja": "Amazon",
+     "preco": 3298.9999999999995
+    },
+    {
+     "loja": "Fast Shop",
+     "preco": 3299.0
+    },
+    {
+     "loja": "Electrolux",
+     "preco": 3299.0,
+     "parcelas": 21,
+     "valor_parcela": 157.09,
+     "total_parcelado": 3298.89,
+     "com_juros": false
+    },
+    {
+     "loja": "Americanas",
+     "preco": 3299.0,
+     "parcelas": 8,
+     "valor_parcela": 412.37,
+     "total_parcelado": 3298.96,
+     "com_juros": false
+    },
+    {
+     "loja": "Magazine Luiza",
+     "preco": 7299.9,
+     "parcelas": 10,
+     "valor_parcela": 729.99,
+     "total_parcelado": 7299.9,
+     "com_juros": false
+    }
+   ],
+   "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:07-03:00",
    "preco_atual": 3298.9999999999995,
    "loja_destaque": "Amazon",
    "comparador": [
@@ -38240,6 +38363,45 @@
    "valor_parcela": 146.07,
    "total_parcelado": 1898.91,
    "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:07-03:00",
+   "preco_atual": 1899.0,
+   "loja_destaque": "Electrolux",
+   "comparador": [
+    {
+     "loja": "Electrolux",
+     "preco": 1899.0,
+     "parcelas": 13,
+     "valor_parcela": 146.07,
+     "total_parcelado": 1898.91,
+     "com_juros": false
+    },
+    {
+     "loja": "Americanas",
+     "preco": 2089.05,
+     "parcelas": 8,
+     "valor_parcela": 274.87,
+     "total_parcelado": 2198.96,
+     "com_juros": true
+    },
+    {
+     "loja": "Fast Shop",
+     "preco": 2199.0
+    },
+    {
+     "loja": "Webcontinental",
+     "preco": 2238.88,
+     "parcelas": 8,
+     "valor_parcela": 279.86,
+     "total_parcelado": 2238.88,
+     "com_juros": false
+    }
+   ],
+   "parcelas_sem_juros": 13,
+   "valor_parcela": 146.07,
+   "total_parcelado": 1898.91,
+   "via_servico": false
   }
  ],
  "fogao-de-embutir-electrolux-fe4bb-4-bocas-acendimento-automa@electrolux": [
@@ -39007,6 +39169,11 @@
    "data": "2026-11-30T16:08-03:00",
    "preco_atual": 2199.0,
    "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:07-03:00",
+   "preco_atual": 2199.0,
+   "via_servico": false
   }
  ],
  "geladeira-electrolux-frost-free-inverter-492l-efficient-com-@electrolux": [
@@ -39772,6 +39939,11 @@
   },
   {
    "data": "2026-11-30T16:08-03:00",
+   "preco_atual": 4599.0,
+   "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:08-03:00",
    "preco_atual": 4599.0,
    "via_servico": false
   }
@@ -43190,6 +43362,26 @@
     }
    ],
    "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:08-03:00",
+   "preco_atual": 3488.58,
+   "loja_destaque": "Amazon",
+   "comparador": [
+    {
+     "loja": "Amazon",
+     "preco": 3488.58
+    },
+    {
+     "loja": "Magazine Luiza",
+     "preco": 3899.0,
+     "parcelas": 10,
+     "valor_parcela": 410.42,
+     "total_parcelado": 4104.2,
+     "com_juros": true
+    }
+   ],
+   "via_servico": false
   }
  ],
  "lava-e-seca-lg-12-vc4-cv5012pc4a-cor-inox@buscape": [
@@ -46582,6 +46774,38 @@
     }
    ],
    "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:08-03:00",
+   "preco_atual": 4099.0,
+   "loja_destaque": "Fast Shop",
+   "comparador": [
+    {
+     "loja": "Fast Shop",
+     "preco": 4099.0
+    },
+    {
+     "loja": "Magazine Luiza",
+     "preco": 4159.0,
+     "parcelas": 10,
+     "valor_parcela": 437.79,
+     "total_parcelado": 4377.9,
+     "com_juros": true
+    },
+    {
+     "loja": "Americanas",
+     "preco": 4294.11,
+     "parcelas": 8,
+     "valor_parcela": 553.36,
+     "total_parcelado": 4426.88,
+     "com_juros": true
+    },
+    {
+     "loja": "Amazon",
+     "preco": 4549.89
+    }
+   ],
+   "via_servico": false
   }
  ],
  "lava-e-seca-lg-12-vc4-cv5012pc4a-cor-inox@angeloni": [
@@ -47262,6 +47486,11 @@
   },
   {
    "data": "2026-11-30T16:08-03:00",
+   "preco_atual": 3899.0,
+   "via_servico": false
+  },
+  {
+   "data": "2026-11-30T17:08-03:00",
    "preco_atual": 3899.0,
    "via_servico": false
   }
