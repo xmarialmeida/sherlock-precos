@@ -49286,5 +49286,31 @@
    "preco_atual": 4549.0,
    "via_servico": false
   }
+ ],
+ "lava-e-seca-lg-12kg-vc5-cv3012mc5-cor-titanio@buscape": [
+  {
+   "data": "2026-12-01T00:48-03:00",
+   "preco_atual": 3894.05,
+   "loja_destaque": "Loja Online LG",
+   "comparador": [
+    {
+     "loja": "Loja Online LG",
+     "preco": 3894.05
+    },
+    {
+     "loja": "Webcontinental",
+     "preco": 3946.86,
+     "parcelas": 8,
+     "valor_parcela": 519.37,
+     "total_parcelado": 4154.96,
+     "com_juros": true
+    },
+    {
+     "loja": "Amazon",
+     "preco": 5199.0
+    }
+   ],
+   "via_servico": false
+  }
  ]
 }
