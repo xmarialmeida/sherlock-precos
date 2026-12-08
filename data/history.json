@@ -39021,6 +39021,11 @@
    "data": "2026-12-07T22:07-03:00",
    "preco_atual": 605.32,
    "via_servico": false
+  },
+  {
+   "data": "2026-12-07T23:07-03:00",
+   "preco_atual": 605.32,
+   "via_servico": false
   }
  ],
  "lava-e-seca-smart-com-inteligencia-artificial-aidd-12kg-lg-v@amazon": [
@@ -40526,6 +40531,10 @@
   },
   {
    "data": "2026-12-07T22:07-03:00",
+   "erro": "preço não encontrado na página"
+  },
+  {
+   "data": "2026-12-07T23:07-03:00",
    "erro": "preço não encontrado na página"
   }
  ],
@@ -53885,6 +53894,46 @@
     }
    ],
    "via_servico": false
+  },
+  {
+   "data": "2026-12-07T23:07-03:00",
+   "preco_atual": 3298.9999999999995,
+   "loja_destaque": "Amazon",
+   "comparador": [
+    {
+     "loja": "Amazon",
+     "preco": 3298.9999999999995
+    },
+    {
+     "loja": "Fast Shop",
+     "preco": 3299.0
+    },
+    {
+     "loja": "Electrolux",
+     "preco": 3299.0,
+     "parcelas": 6,
+     "valor_parcela": 549.83,
+     "total_parcelado": 3298.98,
+     "com_juros": false
+    },
+    {
+     "loja": "Americanas",
+     "preco": 3299.0,
+     "parcelas": 8,
+     "valor_parcela": 412.37,
+     "total_parcelado": 3298.96,
+     "com_juros": false
+    },
+    {
+     "loja": "Magazine Luiza",
+     "preco": 6934.91,
+     "parcelas": 10,
+     "valor_parcela": 729.99,
+     "total_parcelado": 7299.9,
+     "com_juros": true
+    }
+   ],
+   "via_servico": false
   }
  ],
  "fogao-de-embutir-electrolux-fe4bb-4-bocas-acendimento-automa@buscape": [
@@ -66582,6 +66631,43 @@
    ],
    "parcelado_com_juros": "8x de R$ 274,87 (total R$ 2.198,96)",
    "via_servico": false
+  },
+  {
+   "data": "2026-12-07T23:07-03:00",
+   "preco_atual": 2089.05,
+   "loja_destaque": "Americanas",
+   "comparador": [
+    {
+     "loja": "Americanas",
+     "preco": 2089.05,
+     "parcelas": 8,
+     "valor_parcela": 274.87,
+     "total_parcelado": 2198.96,
+     "com_juros": true
+    },
+    {
+     "loja": "Fast Shop",
+     "preco": 2199.0
+    },
+    {
+     "loja": "Electrolux",
+     "preco": 2199.0,
+     "parcelas": 15,
+     "valor_parcela": 146.6,
+     "total_parcelado": 2199.0,
+     "com_juros": false
+    },
+    {
+     "loja": "Webcontinental",
+     "preco": 2199.0,
+     "parcelas": 8,
+     "valor_parcela": 274.87,
+     "total_parcelado": 2198.96,
+     "com_juros": false
+    }
+   ],
+   "parcelado_com_juros": "8x de R$ 274,87 (total R$ 2.198,96)",
+   "via_servico": false
   }
  ],
  "fogao-de-embutir-electrolux-fe4bb-4-bocas-acendimento-automa@electrolux": [
@@ -68265,6 +68351,11 @@
   },
   {
    "data": "2026-12-07T22:07-03:00",
+   "preco_atual": 2099.0,
+   "via_servico": false
+  },
+  {
+   "data": "2026-12-07T23:07-03:00",
    "preco_atual": 2099.0,
    "via_servico": false
   }
@@ -77153,6 +77244,27 @@
      "com_juros": true
     }
    ],
+   "via_servico": false
+  },
+  {
+   "data": "2026-12-07T23:07-03:00",
+   "preco_atual": 4089.0,
+   "loja_destaque": "Magazine Luiza",
+   "comparador": [
+    {
+     "loja": "Magazine Luiza",
+     "preco": 4089.0,
+     "parcelas": 10,
+     "valor_parcela": 430.42,
+     "total_parcelado": 4304.2,
+     "com_juros": true
+    },
+    {
+     "loja": "Amazon",
+     "preco": 4274.049999999999
+    }
+   ],
+   "parcelado_com_juros": "10x de R$ 430,42 (total R$ 4.304,20)",
    "via_servico": false
   }
  ],
