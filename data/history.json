@@ -8156,6 +8156,16 @@
    "total_parcelado": 2040.0,
    "preco_original": 2971.0,
    "via_servico": false
+  },
+  {
+   "data": "2026-12-07T21:07-03:00",
+   "preco_atual": 1938.0,
+   "preco_pix": 1938.0,
+   "parcelas_sem_juros": 8,
+   "valor_parcela": 255.0,
+   "total_parcelado": 2040.0,
+   "preco_original": 2971.0,
+   "via_servico": false
   }
  ],
  "micro-ondas-brastemp-23l-inox-com-multi-preparos-bms23ar@brastemp": [
@@ -10701,6 +10711,11 @@
   },
   {
    "data": "2026-12-07T20:07-03:00",
+   "preco_atual": 4459.0,
+   "via_servico": false
+  },
+  {
+   "data": "2026-12-07T21:07-03:00",
    "preco_atual": 4459.0,
    "via_servico": false
   }
@@ -13456,6 +13471,11 @@
   },
   {
    "data": "2026-12-07T20:07-03:00",
+   "preco_atual": 3999.01,
+   "via_servico": false
+  },
+  {
+   "data": "2026-12-07T21:07-03:00",
    "preco_atual": 3999.01,
    "via_servico": false
   }
@@ -31584,6 +31604,46 @@
     }
    ],
    "via_servico": false
+  },
+  {
+   "data": "2026-12-07T21:07-03:00",
+   "preco_atual": 1599.0,
+   "loja_destaque": "Amazon",
+   "comparador": [
+    {
+     "loja": "Amazon",
+     "preco": 1599.0
+    },
+    {
+     "loja": "Fast Shop",
+     "preco": 1689.0
+    },
+    {
+     "loja": "Webcontinental",
+     "preco": 1724.9,
+     "parcelas": 8,
+     "valor_parcela": 222.49,
+     "total_parcelado": 1779.92,
+     "com_juros": true
+    },
+    {
+     "loja": "Americanas",
+     "preco": 1779.71,
+     "parcelas": 8,
+     "valor_parcela": 229.34,
+     "total_parcelado": 1834.72,
+     "com_juros": true
+    },
+    {
+     "loja": "Magazine Luiza",
+     "preco": 1827.45,
+     "parcelas": 10,
+     "valor_parcela": 196.5,
+     "total_parcelado": 1965.0,
+     "com_juros": true
+    }
+   ],
+   "via_servico": false
   }
  ],
  "lava-e-seca-lg-14kg-vc4-cv5014pc4-cor-inox@buscape": [
@@ -38946,6 +39006,11 @@
    "data": "2026-12-07T20:07-03:00",
    "preco_atual": 605.32,
    "via_servico": false
+  },
+  {
+   "data": "2026-12-07T21:07-03:00",
+   "preco_atual": 605.32,
+   "via_servico": false
   }
  ],
  "lava-e-seca-smart-com-inteligencia-artificial-aidd-12kg-lg-v@amazon": [
@@ -40439,6 +40504,10 @@
   },
   {
    "data": "2026-12-07T20:07-03:00",
+   "erro": "preço não encontrado na página"
+  },
+  {
+   "data": "2026-12-07T21:07-03:00",
    "erro": "preço não encontrado na página"
   }
  ],
@@ -53678,6 +53747,46 @@
     }
    ],
    "via_servico": false
+  },
+  {
+   "data": "2026-12-07T21:07-03:00",
+   "preco_atual": 3298.9999999999995,
+   "loja_destaque": "Amazon",
+   "comparador": [
+    {
+     "loja": "Amazon",
+     "preco": 3298.9999999999995
+    },
+    {
+     "loja": "Fast Shop",
+     "preco": 3299.0
+    },
+    {
+     "loja": "Electrolux",
+     "preco": 3299.0,
+     "parcelas": 6,
+     "valor_parcela": 549.83,
+     "total_parcelado": 3298.98,
+     "com_juros": false
+    },
+    {
+     "loja": "Americanas",
+     "preco": 3299.0,
+     "parcelas": 8,
+     "valor_parcela": 412.37,
+     "total_parcelado": 3298.96,
+     "com_juros": false
+    },
+    {
+     "loja": "Magazine Luiza",
+     "preco": 6934.91,
+     "parcelas": 10,
+     "valor_parcela": 729.99,
+     "total_parcelado": 7299.9,
+     "com_juros": true
+    }
+   ],
+   "via_servico": false
   }
  ],
  "fogao-de-embutir-electrolux-fe4bb-4-bocas-acendimento-automa@buscape": [
@@ -66264,6 +66373,43 @@
    ],
    "parcelado_com_juros": "8x de R$ 274,87 (total R$ 2.198,96)",
    "via_servico": false
+  },
+  {
+   "data": "2026-12-07T21:07-03:00",
+   "preco_atual": 2089.05,
+   "loja_destaque": "Americanas",
+   "comparador": [
+    {
+     "loja": "Americanas",
+     "preco": 2089.05,
+     "parcelas": 8,
+     "valor_parcela": 274.87,
+     "total_parcelado": 2198.96,
+     "com_juros": true
+    },
+    {
+     "loja": "Fast Shop",
+     "preco": 2199.0
+    },
+    {
+     "loja": "Electrolux",
+     "preco": 2199.0,
+     "parcelas": 15,
+     "valor_parcela": 146.6,
+     "total_parcelado": 2199.0,
+     "com_juros": false
+    },
+    {
+     "loja": "Webcontinental",
+     "preco": 2199.0,
+     "parcelas": 8,
+     "valor_parcela": 274.87,
+     "total_parcelado": 2198.96,
+     "com_juros": false
+    }
+   ],
+   "parcelado_com_juros": "8x de R$ 274,87 (total R$ 2.198,96)",
+   "via_servico": false
   }
  ],
  "fogao-de-embutir-electrolux-fe4bb-4-bocas-acendimento-automa@electrolux": [
@@ -67934,6 +68080,11 @@
    "data": "2026-12-07T20:07-03:00",
    "preco_atual": 2099.0,
    "via_servico": false
+  },
+  {
+   "data": "2026-12-07T21:07-03:00",
+   "preco_atual": 2099.0,
+   "via_servico": false
   }
  ],
  "geladeira-electrolux-frost-free-inverter-492l-efficient-com-@electrolux": [
@@ -69602,6 +69753,11 @@
   },
   {
    "data": "2026-12-07T20:07-03:00",
+   "preco_atual": 4299.0,
+   "via_servico": false
+  },
+  {
+   "data": "2026-12-07T21:07-03:00",
    "preco_atual": 4299.0,
    "via_servico": false
   }
@@ -76755,6 +76911,26 @@
     }
    ],
    "parcelado_com_juros": "10x de R$ 430,42 (total R$ 4.304,20)",
+   "via_servico": false
+  },
+  {
+   "data": "2026-12-07T21:07-03:00",
+   "preco_atual": 3928.9999999999995,
+   "loja_destaque": "Amazon",
+   "comparador": [
+    {
+     "loja": "Amazon",
+     "preco": 3928.9999999999995
+    },
+    {
+     "loja": "Magazine Luiza",
+     "preco": 4089.0,
+     "parcelas": 10,
+     "valor_parcela": 430.42,
+     "total_parcelado": 4304.2,
+     "com_juros": true
+    }
+   ],
    "via_servico": false
   }
  ],
@@ -85200,6 +85376,35 @@
   },
   {
    "data": "2026-12-07T20:08-03:00",
+   "preco_atual": 4068.83,
+   "loja_destaque": "Magazine Luiza",
+   "comparador": [
+    {
+     "loja": "Magazine Luiza",
+     "preco": 4068.83,
+     "parcelas": 10,
+     "valor_parcela": 428.3,
+     "total_parcelado": 4283.0,
+     "com_juros": true
+    },
+    {
+     "loja": "Amazon",
+     "preco": 4504.1
+    },
+    {
+     "loja": "Angeloni",
+     "preco": 5499.0,
+     "parcelas": 6,
+     "valor_parcela": 916.5,
+     "total_parcelado": 5499.0,
+     "com_juros": false
+    }
+   ],
+   "parcelado_com_juros": "10x de R$ 428,30 (total R$ 4.283,00)",
+   "via_servico": false
+  },
+  {
+   "data": "2026-12-07T21:07-03:00",
    "preco_atual": 4068.83,
    "loja_destaque": "Magazine Luiza",
    "comparador": [
