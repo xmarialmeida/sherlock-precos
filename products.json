@@ -5,36 +5,6 @@
   },
   "produtos": [
     {
-      "id": "geladeira-brastemp-bre66ak",
-      "nome": "Geladeira Inteligente B.Smart Brastemp 500L Inox (BRE66AK)",
-      "preco_alvo": null,
-      "ofertas": [
-        {
-          "loja": "Fast Shop",
-          "url": "https://site.fastshop.com.br/refrigerador-brastemp-inverse-frost-free-500l-inox-classe-a-inteligente-com-fresh-space-bivolt---bre66ak-brbre66akxna_prd/p?idsku=156903"
-        },
-        {
-          "loja": "Buscape",
-          "url": "https://www.buscape.com.br/geladeira/geladeira-brastemp-bre66ak-frost-free-inverse-500-litros"
-        }
-      ]
-    },
-    {
-      "id": "fogao-brastemp-byo4ebr",
-      "nome": "Fogão Brastemp 4 bocas de embutir Inox (BYO4EBR)",
-      "preco_alvo": null,
-      "ofertas": [
-        {
-          "loja": "Brastemp",
-          "url": "https://www.brastemp.com.br/fogao-brastemp-4-bocas-de-embutir-inox-com-dupla-chama-e-grades-individuais-byo4ebr/p"
-        },
-        {
-          "loja": "Buscapé",
-          "url": "https://www.buscape.com.br/fogao/fogao-de-embutir-brastemp-byo4ebr-4-bocas-acabamento-inox-acendimento-automatico"
-        }
-      ]
-    },
-    {
       "id": "micro-ondas-brastemp-multi-preparos-com-23-litros-de-capacid",
       "nome": "Micro-ondas Brastemp Multi Preparos com 23 Litros de Capacidade Inox - BMS23AR",
       "preco_alvo": null,
@@ -76,17 +46,6 @@
       ]
     },
     {
-      "id": "geladeira-electrolux-frost-free-inverter-492l-efficient-com-",
-      "nome": "Geladeira Electrolux Frost Free Inverter 492L Efficient com AutoSense Inverse SmartBivolt Inox (IB7ST)",
-      "preco_alvo": null,
-      "ofertas": [
-        {
-          "loja": "Electrolux",
-          "url": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-492l-efficient-com-autosense-inverse-smartbivolt-inox-ib7st/p"
-        }
-      ]
-    },
-    {
       "id": "lava-e-seca-samsung-11kg-eco-bubble-wd11a-wd11a4453bx-cor-in",
       "nome": "Lava e Seca Samsung 11kg Eco Bubble WD11A WD11A4453BX cor Inox",
       "preco_alvo": null,
@@ -94,17 +53,6 @@
         {
           "loja": "Buscapé",
           "url": "https://www.buscape.com.br/lavadora-roupas/lava-e-seca-samsung-11kg-eco-bubble-wd11a-wd11a4453bx-inox"
-        }
-      ]
-    },
-    {
-      "id": "lava-e-seca-lg-12-vc4-cv5012pc4a-cor-inox",
-      "nome": "Lava e Seca LG 12 VC4 CV5012PC4A cor Inox",
-      "preco_alvo": null,
-      "ofertas": [
-        {
-          "loja": "Buscapé",
-          "url": "https://www.buscape.com.br/lavadora-roupas/lava-e-seca-lg-12kg-vc4-cv5012pc4a-cor-inox"
         }
       ]
     }
